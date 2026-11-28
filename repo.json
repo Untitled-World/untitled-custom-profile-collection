@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-custom-profile-collection",
+  "kind": "collection",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-custom-profile-collection/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-custom-profile-collection/",
+  "status": "ready"
+}
